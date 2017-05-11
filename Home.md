@@ -10,10 +10,12 @@
 * 20.07 : BioInnovation Summer Symposium 
 * 26.07 : What's next? 
 
-#Prezi
-Login to prezi account:
-Username: simon_grund@live.dk
-Password: bioinnovation
+# Prezi
 
-link to first presentation, for May 17th (Feel free to login and edit)
+Login to prezi account:  
+Username: simon_grund@live.dk  
+Password: bioinnovation  
+
+
+link to first presentation, for May 17th (Feel free to login and edit)  
 http://prezi.com/se5krvjdol7g/?utm_campaign=share&utm_medium=copy
