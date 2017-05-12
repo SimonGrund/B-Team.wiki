@@ -14,7 +14,7 @@
 
 Login to prezi account:  
 Username: simon_grund@live.dk  
-Password: bioinnovation  
+Password: Bioinnovation  
 
 
 link to first presentation, for May 17th (Feel free to login and edit)  
