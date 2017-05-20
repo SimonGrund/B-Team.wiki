@@ -19,3 +19,8 @@ Password: Bioinnovation
 
 link to first presentation, for May 17th (Feel free to login and edit)  
 http://prezi.com/se5krvjdol7g/?utm_campaign=share&utm_medium=copy
+
+
+# Meetings
+* 24.05.2017 5 pm
+* 05.06.2017 10 am
